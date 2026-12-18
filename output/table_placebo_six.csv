@@ -1,0 +1,2 @@
+﻿spec,outcome,h,true_beta,placebo_mean,placebo_sd,n_exceed,n_draws,perm_p_two_sided
+six,ln_dep,2,0.28713430215349917,-0.0005285940895536973,0.03382412329570995,0,500,0.0

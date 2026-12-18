@@ -1,0 +1,9 @@
+﻿keyword,tier,role,period,failed_2023,source,CERT,NAME,CITY,STALP,ACTIVE
+BANK OF NEW YORK MELLON,1,託管,2021-2026,0,Circle S-1 (2025): Circle Reserve Fund 由 BNY 託管,639,The Bank of New York Mellon,New York,NY,1
+CITIZENS TRUST BANK,2,存放,2022-2023,0,Circle 2023/01 attestation,8033,Citizens Trust Bank,Atlanta,GA,1
+FLAGSTAR,-1,排除(2022/12合併),2022-2023,0,Circle 2023/01 attestation (NYCB division),32541,"Flagstar Bank, National Association",Hicksville,NY,1
+SILICON VALLEY BANK,2,存放,2021-2023,1,Circle 2023/01 attestation,24735,Silicon Valley Bank,Santa Clara,CA,0
+SIGNATURE BANK,3,結算(兼存放),2021-2023,1,Circle 2023/01 attestation; Signet 結算網路,57053,Signature Bank,New York,NY,0
+SILVERGATE BANK,3,結算(兼存放),2021-2023,1,Circle 2023/01 attestation; SEN 結算網路,27330,Silvergate Bank,La Jolla,CA,0
+CUSTOMERS BANK,3,結算(兼存放),2023-2026,0,Circle 2023/01 attestation; CBIT 即時結算,34444,Customers Bank,Malvern,PA,1
+CROSS RIVER BANK,3,結算,2023-2026,0,Circle mint/redeem 合作銀行 (2023 起),58410,Cross River Bank,Fort Lee,NJ,1
